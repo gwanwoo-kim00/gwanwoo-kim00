@@ -1,7 +1,8 @@
 # 김관우
 
-반도체 설계·검증 직무를 준비하고 있습니다.
-2026년 반도체 설계 및 검증 교육을 이수했고, Verilog/SystemVerilog로 설계한 회로를 UVM으로 검증하고 Basys3 보드에서 동작을 확인하는 프로젝트를 해 왔습니다.
+반도체 관련 프로젝트 정리
+
+2026년 반도체 설계 및 검증 교육을 이수했고, Verilog/SystemVerilog로 설계한 회로를 UVM으로 검증하고 Basys3 보드에서 동작을 확인하는 프로젝트를 했습니다.
 
 - Contact: xyzcad00@naver.com
 
