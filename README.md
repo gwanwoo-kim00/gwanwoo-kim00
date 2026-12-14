@@ -2,7 +2,7 @@
 
 반도체 관련 프로젝트 정리
 
-2026년 반도체 설계 및 검증 교육을 이수했고, Verilog/SystemVerilog로 설계한 회로를 UVM으로 검증하고 Basys3 보드에서 동작을 확인하는 프로젝트를 했습니다.
+2026년 반도체 설계 및 검증 교육을 이수했고, Verilog/SystemVerilog로 설계한 회로를 UVM으로 검증하고 Basys3 보드에서 동작을 확인하는 프로젝트를 진행했습니다.
 
 - Contact: xyzcad00@naver.com
 
