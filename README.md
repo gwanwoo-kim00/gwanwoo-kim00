@@ -18,6 +18,13 @@
 - RAL 예상 모델을 도입해 스코어보드 오판 44건 → 0건
 - 검증한 RTL을 MicroBlaze SoC에 통합해 Basys3에서 폴링·인터럽트 드라이버로 동작 확인
 
+### [비동기 FIFO 설계 및 CDC 검증](https://github.com/gwanwoo-kim00/async-fifo-cdc)
+`SystemVerilog` `SVA` `CDC` `Vivado` `Basys3` · 개인
+
+- Gray 포인터와 2단 동기화기를 사용한 비동기 FIFO RTL 설계
+- 랜덤 1000개 큐 스코어보드 검증, SVA 5개, 주입한 버그 3/3 검출
+- Basys3에서 50MHz/37.5MHz 두 클럭으로 동작 확인, report_cdc로 동기화기 인식 확인
+
 ### [RV32I Multi-Cycle CPU + AMBA APB SoC](https://github.com/gwanwoo-kim00/RV32I-APB-SoC)
 `SystemVerilog` `RISC-V` `AMBA APB` `Basys3` · 4인 팀
 
@@ -49,6 +56,7 @@
 |---|---|
 | HDL | Verilog, SystemVerilog |
 | 검증 | UVM, SVA, RAL, 기능/코드 커버리지, 회귀 테스트 자동화 |
+| 설계 | FSM, 비동기 FIFO, CDC(클럭 도메인 교차) |
 | 툴 | Synopsys VCS · Verdi · URG, Xilinx Vivado · Vitis |
 | 버스 / 프로토콜 | AMBA AXI4-Lite, APB, UART |
 | 하드웨어 | Basys3 (Artix-7), MicroBlaze, STM32F411 |
