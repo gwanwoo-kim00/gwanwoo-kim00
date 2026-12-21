@@ -58,6 +58,6 @@
 | 검증 | UVM, SVA, RAL, 기능/코드 커버리지, 회귀 테스트 자동화 |
 | 설계 | FSM, 비동기 FIFO, CDC(클럭 도메인 교차) |
 | 툴 | Synopsys VCS · Verdi · URG, Xilinx Vivado · Vitis |
-| 버스 / 프로토콜 | AMBA AXI4-Lite, APB, UART |
+| 버스 / 프로토콜 | AMBA AXI4-Lite / AHB / APB, UART, I2C, SPI |
 | 하드웨어 | Basys3 (Artix-7), MicroBlaze, STM32F411 |
-| 언어 | C, Python |
+| 언어 | C, C++, Python |
