@@ -2,13 +2,21 @@
 
 반도체 관련 프로젝트 정리
 
-2026년 반도체 설계 및 검증 교육을 이수했습니다. Verilog/SystemVerilog로 회로를 설계하고, UVM과 SVA로 검증한 뒤 Basys3 보드에서 동작을 확인하는 프로젝트를 주로 진행했으며, STM32 기반 임베디드 프로젝트도 함께 했습니다.
+2026년 반도체 설계 및 검증 교육을 이수했습니다. Verilog/SystemVerilog로 회로를 설계하고, UVM과 SVA로 검증한 뒤 FPGA 보드에서 동작을 확인하는 프로젝트를 주로 진행했으며, STM32 기반 임베디드 프로젝트도 함께 했습니다.
 
 - Contact: xyzcad00@naver.com
 
 ---
 
 ## 설계·검증 프로젝트
+
+### [Zynq 기반 FIR 필터 하드웨어 가속기](https://github.com/gwanwoo-kim00/zynq-fir-accelerator)
+`Verilog` `AXI4-Lite` `AXI4-Stream` `DMA` `Zynq` `Vivado/Vitis` · 개인
+
+- 8탭 FIR 필터 RTL을 설계하고 AXI DMA로 ARM과 연결, 보드에서 100만 샘플 오류 0
+- 4단 파이프라인으로 필터 최대 클럭 74.2MHz → 211.7MHz (배치·배선 후)
+- 캐시 처리 병목을 찾아 ARM 단일 코어 대비 속도 2.19배 → 5.76배
+- 무작위 백프레셔 시뮬레이션에서 데이터 손실 0
 
 ### [AXI4-Lite Peripheral UVM 검증 & MicroBlaze SoC 통합](https://github.com/gwanwoo-kim00/axi4lite-uvm-verification)
 `SystemVerilog` `UVM` `SVA` `RAL` `VCS/Verdi` `Vivado/Vitis`
@@ -57,8 +65,8 @@
 |---|---|
 | HDL | Verilog, SystemVerilog |
 | 검증 | UVM, SVA, RAL, 기능/코드 커버리지, 회귀 테스트 자동화 |
-| 설계 | FSM, 비동기 FIFO, CDC(클럭 도메인 교차) |
+| 설계 | FSM, 파이프라인, valid/ready 백프레셔, 비동기 FIFO, CDC(클럭 도메인 교차) |
 | 툴 | Synopsys VCS · Verdi · URG, Xilinx Vivado · Vitis |
-| 버스 / 프로토콜 | AMBA AXI4-Lite / AHB / APB, UART, I2C, SPI |
-| 하드웨어 | Basys3 (Artix-7), MicroBlaze, STM32F411, Puzhi PZ7020-StarLite |
+| 버스 / 프로토콜 | AMBA AXI4-Lite / AXI4-Stream / AHB / APB, UART, I2C, SPI |
+| 하드웨어 | Zynq-7020 (Puzhi PZ7020-StarLite), Basys3 (Artix-7), MicroBlaze, STM32F411 |
 | 언어 | C, C++, Python |
